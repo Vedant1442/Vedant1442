@@ -10,17 +10,9 @@
 
 ### 👨‍💻 About
 
-- 🔭 **Currently Building**: [FinSentry](https://github.com/Vedant1442/finsentry) — AI agents in Discord that monitor cloud spend, request approval, and fix infrastructure waste.
+- 🔭 **Currently Building**: Autonomous AI agents, cloud automation, and developer tooling.
 - ⚡ **Core Stack**: **TypeScript**, **Next.js**, **React**, **Node.js**, **Python**, and **Tailwind CSS**.
-- 🧠 **Focus**: Agentic AI, Model Context Protocol (MCP), cloud automation, and developer tooling.
-
----
-
-### 🚀 Featured Project
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| ⚡ **[FinSentry](https://github.com/Vedant1442/finsentry)** | AI agents in Discord that monitor cloud costs, request user permissions, and optimize waste. | `Python` `AI Agents` `Discord` |
+- 🧠 **Focus**: Agentic AI, Model Context Protocol (MCP), and distributed web systems.
 
 ---
 
